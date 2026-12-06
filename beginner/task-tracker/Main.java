@@ -4,7 +4,7 @@ public class Main {
     int id = 0;
     String description;
     final String[] status = { "to-do", "in-progress", "done" };
-    Date createdAt;
+    // Date createdAt;
     Date updatedAt;
 
     public static void main(String[] args) {
@@ -13,7 +13,6 @@ public class Main {
         switch (command) {
             case "add":
                 // code to add a task
-                System.out.println("Adding a new task...");
                 addTask(args);
                 break;
             case "update":
@@ -36,7 +35,15 @@ public class Main {
     }
 
     private static void addTask(String[] args) {
+        Date createdAt = new Date();
+        for (int i = 1; i < args.length; i++) {
+            System.out.println("Output: Task added successfully " +
+                    "(" +
+                    args[i] +
+                    ")." +
+                    " Created at: " +
+                    createdAt);
+        }
         // code to add a task
-
     }
 }
