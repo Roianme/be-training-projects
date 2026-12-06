@@ -1,7 +1,7 @@
 # This will be my documentation of this project:
 https://roadmap.sh/projects/task-tracker
 
-06/12/2026
+## 06/12/2026
 - I will build this from the ground up like I don't know the proper way to do it.
 - I don't know how to build/create CLI in java.
 - So, I searched it up. ITS JUST CONDITIONS.
@@ -28,5 +28,7 @@ At line:1 char:1
     + CategoryInfo          : ObjectNotFound: (java:String) [], CommandNotFoundException
     + FullyQualifiedErrorId : CommandNotFoundException
 ```
+- Solution: Install JDK and add to PATH. Restart Vscode. I can use javac and java in the cli now.
+- After changes, you should always run javac [Class] to compile it.
 
 

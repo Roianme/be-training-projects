@@ -13,6 +13,7 @@ public class Main {
         switch (command) {
             case "add":
                 // code to add a task
+                System.out.println("Adding a new task...");
                 addTask(args);
                 break;
             case "update":
