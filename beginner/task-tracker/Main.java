@@ -1,4 +1,5 @@
 import java.util.Date;
+import java.text.SimpleDateFormat;
 
 public class Main {
     int id = 0;
@@ -36,13 +37,15 @@ public class Main {
 
     private static void addTask(String[] args) {
         Date createdAt = new Date();
+        SimpleDateFormat fmt = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss");
+
         for (int i = 1; i < args.length; i++) {
             System.out.println("Output: Task added successfully " +
                     "(" +
                     args[i] +
                     ")." +
                     " Created at: " +
-                    createdAt);
+                    fmt.format(createdAt));
         }
         // code to add a task
     }
